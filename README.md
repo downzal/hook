@@ -12,9 +12,9 @@
 
 <br>
 
-## v1.1.0
+## v1.1.1
 
-Fixed critical bugs, added helpful comments regarding return values, etc. (Luau only as of now, TypeScript being worked on!) 
+Finally updated the TypeScript version to match the new Luau version. This product is hereby finished, please contact me if any bugs are found (@downzalt on Discord). 
 
 ## Installation
 
